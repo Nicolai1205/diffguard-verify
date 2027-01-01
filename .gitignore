@@ -12,3 +12,5 @@ build/
 *.sqlite3-wal
 *.sqlite3-shm
 state/
+reports/
+
